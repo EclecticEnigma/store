@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Example product one",
+    "description": "One line on what the buyer gets. Replace this.",
+    "format": "PDF",
+    "price": "$5",
+    "buyUrl": ""
+  },
+  {
+    "name": "Example product two",
+    "description": "One line on what the buyer gets. Replace this.",
+    "format": "Template",
+    "price": "$9",
+    "buyUrl": ""
+  },
+  {
+    "name": "Example freebie",
+    "description": "Free items work too: set price to Free and link the download.",
+    "format": "PDF",
+    "price": "Free",
+    "buyUrl": ""
+  }
+]

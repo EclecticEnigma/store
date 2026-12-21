@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Byte Shelf</title>
+<meta name="description" content="Digital templates and printables. Buy once, download, keep.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav wrap">
+  <a class="wordmark" href="#top">Byte Shelf</a>
+  <a class="btn btn--primary" href="#shelf">Shop</a>
+</header>
+
+<main id="top">
+  <section class="hero wrap">
+    <h1>Useful files, ready to download.</h1>
+    <p class="lead">Templates and printables you buy once and keep.</p>
+    <div class="actions">
+      <a class="btn btn--primary" href="#shelf">Browse the shelf</a>
+      <a class="btn" href="#how">How it works</a>
+    </div>
+  </section>
+
+  <section id="shelf" class="shelf wrap" aria-labelledby="shelf-h">
+    <div class="shelf-head">
+      <h2 id="shelf-h">On the shelf</h2>
+      <label class="filter">
+        <span>Filter</span>
+        <input id="q" type="search" placeholder="Search by name or format" autocomplete="off">
+      </label>
+    </div>
+    <ul id="list" class="ruled" aria-live="polite"></ul>
+    <p id="empty" class="empty" hidden>Nothing matches that.</p>
+    <noscript><p class="empty">Turn on JavaScript to see the products.</p></noscript>
+  </section>
+
+  <section id="how" class="how wrap" aria-labelledby="how-h">
+    <h2 id="how-h">From click to download</h2>
+    <ol class="steps">
+      <li><span class="num">1</span><h3>Pick a file</h3><p>Each listing says the format and price.</p></li>
+      <li><span class="num">2</span><h3>Check out</h3><p>Pay on a secure checkout page.</p></li>
+      <li><span class="num">3</span><h3>Download</h3><p>The file arrives by email right away.</p></li>
+    </ol>
+  </section>
+</main>
+
+<footer class="foot wrap">
+  <span class="wordmark">Byte Shelf</span>
+  <span class="muted">Questions? Reply to your receipt email.</span>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
