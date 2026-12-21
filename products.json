@@ -1,23 +1,9 @@
 [
   {
-    "name": "Example product one",
-    "description": "One line on what the buyer gets. Replace this.",
-    "format": "PDF",
-    "price": "$5",
-    "buyUrl": ""
-  },
-  {
-    "name": "Example product two",
-    "description": "One line on what the buyer gets. Replace this.",
-    "format": "Template",
-    "price": "$9",
-    "buyUrl": ""
-  },
-  {
-    "name": "Example freebie",
-    "description": "Free items work too: set price to Free and link the download.",
-    "format": "PDF",
-    "price": "Free",
-    "buyUrl": ""
+    "name": "Class Tap",
+    "description": "Tap-in attendance and a restroom pass on one classroom screen, saved to your own Google Sheet. School license: 10 teachers for $115. District license: 50 teachers for $399. Licenses last one year.",
+    "format": "Google Sheets app",
+    "price": "$25",
+    "buyUrl": "https://millerjr1.gumroad.com/l/class-tap"
   }
 ]
